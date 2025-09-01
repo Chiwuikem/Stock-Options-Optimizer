@@ -1,0 +1,25 @@
+{
+  "name": "stock-options-optimizer",
+  "version": "1.0.0",
+  "description": "Helping poor people like me make money or at least attempt(Not Financial Advice)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chiwuikem/Stock-Options-Optimizer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Chiwuikem/Stock-Options-Optimizer/issues"
+  },
+  "homepage": "https://github.com/Chiwuikem/Stock-Options-Optimizer#readme",
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-scripts": "^5.0.1"
+  }
+}
